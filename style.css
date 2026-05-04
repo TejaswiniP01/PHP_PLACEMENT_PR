@@ -1,0 +1,286 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(120deg, #e0e7ff, #f1f5f9);
+}
+
+/* SIDEBAR */
+.sidebar {
+    position: fixed;
+    width: 230px;
+    height: 100%;
+    background: linear-gradient(180deg, #4f46e5, #2563eb);
+    padding: 20px;
+    color: white;
+}
+
+.sidebar h4 {
+    font-weight: bold;
+    margin-bottom: 30px;
+}
+
+/* SIDEBAR LINKS */
+.sidebar a {
+    display: block;
+    padding: 12px;
+    color: #e0e7ff;
+    text-decoration: none;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    transition: 0.3s;
+}
+
+.sidebar a:hover {
+    background: rgba(255,255,255,0.2);
+    color: white;
+}
+
+/* MAIN */
+.main {
+    margin-left: 230px;
+    padding: 20px;
+    min-height: 100vh;
+}
+
+/* TOPBAR */
+.topbar {
+    background: #ffffff;
+    padding: 15px 25px;
+    border-bottom: 1px solid #ddd;
+    display: flex;
+    justify-content: space-between;
+}
+
+/* CONTENT */
+.content {
+    position: relative;
+    z-index: 1; /* ensures it's above background */
+}
+
+/* CARDS (FIXED VISIBILITY) */
+.card {
+    border-radius: 15px;
+    padding: 20px;
+    background: #ffffff;
+    color: #1e293b; /* DARK TEXT FIX */
+    box-shadow: 0px 6px 15px rgba(0,0,0,0.1);
+    transition: 0.3s;
+    width: 100%;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/* CARD TEXT */
+.card h5 {
+    font-weight: 600;
+    color: #1e293b;
+}
+
+.card p {
+    color: #475569;
+}
+
+/* BUTTON */
+.btn-primary {
+    background: #4f46e5;
+    border: none;
+    border-radius: 8px;
+}
+
+.btn-primary:hover {
+    background: #4338ca;
+}
+
+/* BADGE */
+.badge {
+    font-size: 12px;
+    border-radius: 8px;
+}
+
+/* FORM */
+.form-control {
+    border-radius: 10px;
+    padding: 10px;
+}
+
+/* TABLE */
+table {
+    background: white;
+}
+
+/* ALERT */
+.alert {
+    border-radius: 10px;
+}
+
+/* ICON SPACING */
+.sidebar a i {
+    margin-right: 10px;
+}
+
+/* RESPONSIVE */
+/* SIDEBAR */
+.sidebar {
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 230px;
+    height: 100vh;
+    background: linear-gradient(180deg, #4f46e5, #2563eb);
+    padding: 20px;
+    color: white;
+    z-index: 1000; /* ✅ ADD THIS */
+}
+    .main {
+    margin-left: 230px;
+    padding: 30px;
+}
+    .topbar {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+.row {
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+}
+
+.col-md-4 {
+    padding: 15px;
+}
+
+/* BACKGROUND */
+body {
+    background: linear-gradient(135deg, #eef2ff, #f8fafc);
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* SIDEBAR */
+.sidebar {
+    background: linear-gradient(180deg, #4f46e5, #2563eb);
+}
+
+/* SIDEBAR LINKS */
+.sidebar a {
+    transition: 0.3s;
+}
+
+.sidebar a:hover {
+    background: rgba(255,255,255,0.2);
+    transform: translateX(5px);
+}
+
+/* TOPBAR */
+.topbar {
+    background: #ffffff;
+    padding: 15px 25px;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+/* CARDS */
+.card {
+    border-radius: 12px;
+    padding: 18px;
+    background: #ffffff;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+}
+
+/* BUTTON */
+.btn {
+    border-radius: 8px;
+}
+
+/* SEARCH BOX */
+.form-control {
+    border-radius: 10px;
+    padding: 10px;
+}
+
+body {
+    background: linear-gradient(135deg, #eef2ff, #f8fafc);
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* SIDEBAR */
+.sidebar {
+    position: fixed;
+    width: 230px;
+    height: 100%;
+    background: linear-gradient(180deg, #4f46e5, #2563eb);
+    padding: 20px;
+    color: white;
+}
+
+.sidebar a {
+    display: block;
+    padding: 12px;
+    color: #e2e8f0;
+    text-decoration: none;
+    margin-bottom: 10px;
+}
+
+.sidebar a:hover {
+    background: rgba(255,255,255,0.2);
+}
+
+/* MAIN */
+.main {
+    margin-left: 230px;
+}
+
+/* TOPBAR */
+.topbar {
+    background: white;
+    padding: 15px 25px;
+}
+
+/* CONTENT */
+.content {
+    padding: 20px;
+}
+
+/* CARD */
+.card {
+    border-radius: 12px;
+    padding: 18px;
+    background: #fff;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/* DARK MODE */
+.dark-mode {
+    background: #0f172a;
+    color: #e2e8f0;
+}
+
+.dark-mode .card {
+    background: #1e293b;
+    color: white;
+}
+
+.dark-mode .topbar {
+    background: #1e293b;
+}
+
+.dark-mode .sidebar {
+    background: #020617;
+}
